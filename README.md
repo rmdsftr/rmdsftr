@@ -1,14 +1,10 @@
 # 👋 Hi, I'm Rani!
 
-### 💻 Software Engineer | Backend • Mobile • Web
+### 💻 Software Engineer | Backend Development
 
-I'm **Ramadhani Safitri**, an Information Systems graduate from **Andalas University** who enjoys building reliable and maintainable applications.
+🚀 I work across backend, mobile, and web development using Go, Node.js, Flutter, and React. But backend engineering with Go is my main strength.
 
-🚀 I work across backend, mobile, and web development using Go, Node.js, Flutter, and React.
-
-🧩 I enjoy designing structured applications with multi-tier and layered architectures, MVC, and MVVM.
-
-🌱 Currently exploring microservices, NoSQL databases, and cybersecurity.
+🧩 I enjoy designing building reliable and maintainable applications with clean architecture.
 
 💼 **Open to Software Engineer opportunities!**
 
