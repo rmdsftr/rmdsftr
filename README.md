@@ -2,9 +2,7 @@
 
 ### 💻 Software Engineer | Backend Development
 
-🚀 I work across backend, mobile, and web development using Go, Node.js, Flutter, and React. But backend engineering with Go is my main strength.
-
-🧩 I enjoy designing building reliable and maintainable applications with clean architecture.
+I work across backend, mobile, and web development using Go, Node.js, Flutter, and React. But backend engineering with Go is my main strength. I enjoy designing building reliable and maintainable applications with clean architecture.
 
 💼 **Open to Software Engineer opportunities!**
 
